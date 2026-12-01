@@ -55,11 +55,6 @@ Concevoir, sécuriser, automatiser et superviser une infrastructure Linux permet
 - feature/pilier-4 : automatisation
 - feature/pilier-5 : surveillance
 
-### Membres de l'équipe
-
-- Étudiant 1 : À compléter
-- Étudiant 2 : À compléter
-
 ### Livrables
 
 - Dépôt GitHub contenant les configurations et les scripts.
