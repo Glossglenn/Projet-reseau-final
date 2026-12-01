@@ -13,6 +13,7 @@ services:
       - frontend
     depends_on:
       - portail
+      - api
     restart: unless-stopped
 
   portail:
@@ -24,9 +25,33 @@ services:
       - frontend
     restart: unless-stopped
 
+  api:
+    build: ./app/api
+    container_name: edutech-api
+    env_file: .env
+    networks:
+      - frontend
+      - backend
+    depends_on:
+      - db
+    restart: unless-stopped
+
+  db:
+    image: postgres:16
+    container_name: edutech-db
+    env_file: .env
+    volumes:
+      - db_data:/var/lib/postgresql/data
+    networks:
+      - backend
+    restart: unless-stopped
+
 networks:
   frontend:
     driver: bridge
   backend:
     driver: bridge
     internal: true
+
+volumes:
+  db_data:
