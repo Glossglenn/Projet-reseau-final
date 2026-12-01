@@ -1,0 +1,25 @@
+# Informations sensibles
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+id_ed25519
+id_rsa
+secrets/
+
+# Journaux
+*.log
+
+# Sauvegardes
+backups/
+*.bak
+*.tar.gz
+
+# Machines virtuelles
+*.vdi
+*.vmdk
+*.ova
+
+# Fichiers temporaires
+*.tmp
