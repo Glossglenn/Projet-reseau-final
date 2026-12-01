@@ -1,0 +1,25 @@
+
+network:
+  version: 2
+  ethernets:
+    # Interface NAT - Acces Internet
+    enp0s3:
+      dhcp4: true
+
+    # Passerelle DMZ
+    enp0s8:
+      dhcp4: false
+      addresses:
+        - 192.168.10.1/24
+
+    # Passerelle LAN
+    enp0s9:
+      dhcp4: false
+      addresses:
+        - 192.168.20.1/24
+
+    # Passerelle du reseau de gestion
+    enp0s10:
+      dhcp4: false
+      addresses:
+        - 192.168.30.1/24
