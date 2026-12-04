@@ -1,0 +1,30 @@
+acl "edutech-networks" {
+    127.0.0.1;
+    192.168.10.0/24;
+    192.168.20.0/24;
+    192.168.30.0/24;
+};
+
+options {
+    directory "/var/cache/bind";
+
+    recursion yes;
+    allow-query { edutech-networks; };
+    allow-recursion { edutech-networks; };
+    allow-transfer { none; };
+
+    listen-on {
+        127.0.0.1;
+        192.168.10.1;
+        192.168.20.1;
+        192.168.30.1;
+    };
+    listen-on-v6 { none; };
+
+    forwarders {
+        1.1.1.1;
+        8.8.8.8;
+    };
+    forward only;
+    dnssec-validation auto;
+};

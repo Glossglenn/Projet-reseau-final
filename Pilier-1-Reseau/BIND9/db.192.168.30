@@ -1,0 +1,12 @@
+$TTL 86400
+@ IN SOA ns1.edutech.local. admin.edutech.local. (
+    2026120401
+    3600
+    1800
+    604800
+    86400
+)
+
+@ IN NS ns1.edutech.local.
+1 IN PTR gateway-mgmt.edutech.local.
+
