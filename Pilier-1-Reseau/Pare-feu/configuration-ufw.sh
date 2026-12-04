@@ -36,7 +36,16 @@ sudo ufw allow in on enp0s9 from 192.168.20.0/24 to 192.168.20.1 port 53 proto t
 # MGMT
 sudo ufw allow in on enp0s10 from 192.168.30.0/24 to 192.168.30.1 port 53 proto udp
 sudo ufw allow in on enp0s10 from 192.168.30.0/24 to 192.168.30.1 port 53 proto tcp
-# Activation du pare-feu
+# DHCP - Autorisations IPv4 internes
+
+# DMZ
+sudo ufw allow in on enp0s8 from 0.0.0.0/0 to any port 67 proto udp
+
+# LAN
+sudo ufw allow in on enp0s9 from 0.0.0.0/0 to any port 67 proto udp
+
+# MGMT
+sudo ufw allow in on enp0s10 from 0.0.0.0/0 to any port 67 proto udp# Activation du pare-feu
 sudo ufw enable
 
 # Verification
