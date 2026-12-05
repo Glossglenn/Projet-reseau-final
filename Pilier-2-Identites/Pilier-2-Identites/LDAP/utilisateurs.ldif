@@ -1,0 +1,35 @@
+dn: uid=tech01,ou=Techniciens,dc=edutech,dc=local
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+cn: Technicien 01
+sn: Technicien
+uid: tech01
+uidNumber: 11000
+gidNumber: 10000
+homeDirectory: /home/tech01
+loginShell: /bin/bash
+
+dn: uid=prof01,ou=Enseignants,dc=edutech,dc=local
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+cn: Enseignant 01
+sn: Enseignant
+uid: prof01
+uidNumber: 11001
+gidNumber: 10001
+homeDirectory: /home/prof01
+loginShell: /bin/bash
+
+dn: uid=etudiant01,ou=Etudiants,dc=edutech,dc=local
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+cn: Etudiant 01
+sn: Etudiant
+uid: etudiant01
+uidNumber: 11002
+gidNumber: 10002
+homeDirectory: /home/etudiant01
+loginShell: /bin/bash
